@@ -5,3 +5,6 @@
 3. Author 3 contact info links to LinkedIn & Github
 4. Author 4 contact info links to LinkedIn & Github
 
+[Table of Contents ](https://github.com/fet204/Wiki/wiki/Table-of-Contents)
+
+[Home](https://github.com/fet204/Wiki/wiki )
