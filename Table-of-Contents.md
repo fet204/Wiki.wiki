@@ -1,4 +1,4 @@
-[Home](https://github.com/fet204/Wiki/wiki)
+[Home Page](https://github.com/fet204/Wiki/wiki)
 
 [Page 1 TITLE](https://github.com/fet204/Wiki/wiki/Page-1)
 
