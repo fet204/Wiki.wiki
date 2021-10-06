@@ -1,4 +1,4 @@
-# Welcome to Our AI wiki
+# Welcome to Our The Evolution Of Linux 
 
 this is a brief summary of what our wiki covers... (should be a paragraph)
 
