@@ -2,7 +2,7 @@
 
 [Page 1 TITLE](https://github.com/fet204/Wiki/wiki/Page-1)
 
-[Page 2 Programs linked to Linux](https://github.com/fet204/Wiki/wiki/Page-2)
+[Page 2 Programs linked to Linux](https://github.com/fet204/Wiki/wiki/Page-2-Programs-Linked-to-Linux)
 
 [Page 3 TITLE](https://github.com/fet204/Wiki/wiki/Page-3)
 
