@@ -1,6 +1,6 @@
 **Autodesk:**
 - Autodesk Maya is a 3D computer Graphic Application which is used in the development of video games, 3D applications, animated films, TV series, and any visual effects.
--nThe complete name is Autodesk Maya, but it is shortened to “Maya”. This software was previously created by “Alias Systems Corporation”, but Autodesk took all rights under its name. It runs on Windows, MAC OS, and Linux as well.
+- The complete name is Autodesk Maya, but it is shortened to “Maya”. This software was previously created by “Alias Systems Corporation”, but Autodesk took all rights under its name. It runs on Windows, MAC OS, and Linux as well.
 
 
 [Table of Contents](https://github.com/fet204/Wiki/wiki/Table-of-Contents)
