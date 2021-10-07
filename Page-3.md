@@ -5,7 +5,7 @@ Linux is a natural technology for enabling cloud computing because: it’s modul
 ## Security
 Linux is the best option for cloud because of its own security efficiency. 9 of 10 cloud providers on the market are using Linux as Operating system. Because of its own open source helps community to fix bugs and create new security patches depending on need. That being said multiple big public cloud providers like Microsoft Azure, Amazon Web Services, Google cloud etc. are different version of Linux platform users.
 
-## Cloud Linux OS ![](https://www.redandblack.com/opinion/opinion-make-the-switch-to-a-linux-operating-system/article_0b8bb324-5425-11e9-9d96-ab61c820e566.html)
+## Cloud Linux OS 
 Beginning of 2010 Linux decided to release Cloud Linux operating system. Whole OS provides modified kernel  based on Open VZ kernel. The main feature is to separate the environment with its own CPU, memory and IO. After switching to CloudLinux OS and rebooting your device important feature is that New OS does not modified existing packages but leaves you option to boot previous kernel in regular way if needed. CloudLinux virtualizes user accounts using a feature called LVE (LightWeight Virtual Environment) 
 
 
