@@ -6,7 +6,7 @@
 
 [Page 3 TITLE](https://github.com/fet204/Wiki/wiki/Page-3)
 
-[Page 4 TITLE](https://github.com/fet204/Wiki/wiki/Page-4)
+[Page 4 Importance of Linux](https://github.com/fet204/Wiki/wiki/Page-4:-Importance-of-Linux)
 
 [Contact Information](https://github.com/fet204/Wiki/wiki/Contact-Information)
 
