@@ -1,4 +1,4 @@
-![Linux picture](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/1200px-Tux.svg.png)
+![Linux picture](https://media.geeksforgeeks.org/wp-content/uploads/s2-1.jpg)
 
 # Introduction: What is Linux?
 
@@ -10,6 +10,8 @@ So Linux. The big scary thing only hard core programmers use. If you're like me,
 
 ***
 
+![Linux picture](https://content.techgig.com/photo/77219576/heres-why-software-developers-choose-linux-over-windows-for-programming.jpg?28722)
+
 # Body: What Linux is best known for
 
 So open source. What does it mean to be open source? Open source is something that anyone can view and work on. For example when you share a google doc with your classmates and they can view and edit the page. That is the type of open source environment that Linux emulates. Anyone can view it, edit it, copy it, save a copy, and share it with other people. This could either be the base copy or the newly edited version. Coincidentally, this is also why Linux is so popular. Since multiple people can work on it at the same time, there are always cool feature that people make that help make life much easier. The ease of access comes from how it has no operation cost. So anyone from all walks of financial life can approach Linux. One added benefit is that there is a lower issue with ransomware, malware, or viruses. While there are still Linux specific exploitations, it is much less compared to Microsoft’s exploitations.
@@ -17,6 +19,8 @@ So open source. What does it mean to be open source? Open source is something th
 Since Linux is distributed under an open source license, you also get to run any program for any purpose. One nice thing about this is that you can also view the program and how it works. This allows you to change it to suit your needs. If you don’t like how the start menu is a rectangle, you can change it to any shape you want. 
 
 ***
+
+![Linux picture](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6f8t5G8dnRZCK94cr7yanzKhlinCqBOXH4g&usqp=CAU)
 
 # Conclusion: Why its important
 
