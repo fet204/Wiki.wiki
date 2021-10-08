@@ -9,7 +9,7 @@ Page 2 Subject
 
 ***
 Page 3 Subject 
-* Resource 1 link
+* Resource https://cloud.google.com/compute/docs/quickstart-linux
 * Resource  https://www.cloudlinux.com
 
 ***
