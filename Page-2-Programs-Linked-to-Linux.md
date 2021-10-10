@@ -3,6 +3,10 @@
 - The complete name is Autodesk Maya, but it is shortened to “Maya”. This software was previously created by “Alias Systems Corporation”, but Autodesk took all rights under its name. It runs on Windows, MAC OS, and Linux as well.
 
 
+**The Foundry's Nuke**
+- Nuke is a node-based digital compositing and visual effects application first developed by Digital Domain, and used for television and film post-production.
+
+
 [Table of Contents](https://github.com/fet204/Wiki/wiki/Table-of-Contents)
 
 [Home](https://github.com/fet204/Wiki/wiki)
