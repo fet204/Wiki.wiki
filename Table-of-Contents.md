@@ -10,8 +10,5 @@
 
 [Contact Information](https://github.com/fet204/Wiki/wiki/Contact-Information)
 
-
-
-
-[References & Resources](https://github.com/fet204/Wiki/wiki/Table-of-Contents)
+[References & Resources](https://github.com/fet204/Wiki/wiki/References-and-Resources)
 
