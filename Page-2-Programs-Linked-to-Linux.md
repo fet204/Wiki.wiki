@@ -1,4 +1,4 @@
-![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyan3wVXxjPUFvvlICPryDsljAdDMwDthivg&usqp=CAU](Autodesk)
+![Autodesk](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyan3wVXxjPUFvvlICPryDsljAdDMwDthivg&usqp=CAU)
 
 **Autodesk:**
 - Autodesk Maya is a 3D computer Graphic Application which is used in the development of video games, 3D applications, animated films, TV series, and any visual effects.
