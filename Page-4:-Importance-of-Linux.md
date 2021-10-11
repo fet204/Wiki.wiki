@@ -22,7 +22,7 @@ Since Linux is distributed under an open source license, you also get to run any
 
 ![Linux picture](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6f8t5G8dnRZCK94cr7yanzKhlinCqBOXH4g&usqp=CAU)
 
-# Why its important
+# Why Linux is important
 
 So what's the whole point of all these points? Well, Linux has lots to offer only if you are willing to take the chance to learn how it works. While it can be daunting for new people, it is not as bad as you think. Without Linux, there would be much less free ways people can go and teach themselves. When something is open source, people are free to go into depth with the program, explore how it works and teach it to other people who are also learning how something works. Without Linux Microsoft wouldn’t have had a baseline to be created. 
 
