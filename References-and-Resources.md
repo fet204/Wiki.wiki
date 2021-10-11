@@ -14,6 +14,7 @@ Page 3 Subject
 
 ***
 Page 4 Subject 
-* Resource 1 link
-* Resource 2 link
+* [Resource 1 link](https://www.linux.com/what-is-linux/ )
+* [Resource 2 link](https://opensource.com/resources/linux)
+* [Resource 3 link](https://www.linux.com/what-is-linux/ )
 
