@@ -9,12 +9,12 @@ Page 2 Programs linked to Linux
 * Resource 2 link
 
 ***
-Page 3 Subject 
+Page 3 Linux with The Cloud
 * Resource https://cloud.google.com/compute/docs/quickstart-linux
 * Resource  https://www.cloudlinux.com
 
 ***
-Page 4 Subject 
+Page 4 Importance of Linux
 * [Resource 1 link](https://www.linux.com/what-is-linux/ )
 * [Resource 2 link](https://opensource.com/resources/linux)
 * [Resource 3 link](https://www.linux.com/what-is-linux/ )
