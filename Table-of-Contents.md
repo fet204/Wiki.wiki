@@ -1,6 +1,6 @@
 [Home Page](https://github.com/fet204/Wiki/wiki)
 
-[Page 1 The Beginning of Linux](https://github.com/fet204/Wiki/wiki/Page-1)
+[Page 1 The Beginning of Linux](https://github.com/fet204/Wiki/wiki/Page-1:-The-Beginning-of-Linux)
 
 [Page 2 Programs linked to Linux](https://github.com/fet204/Wiki/wiki/Page-2-Programs-Linked-to-Linux)
 
