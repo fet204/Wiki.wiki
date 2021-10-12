@@ -1,13 +1,16 @@
 ![Autodesk](https://thumbor.forbes.com/thumbor/fit-in/416x416/filters%3Aformat%28jpg%29/https%3A%2F%2Fspecials-images.forbesimg.com%2Fimageserve%2F5cd1a2de5f8e4500093c5126%2F0x0.jpg%3Fbackground%3D000000%26cropX1%3D0%26cropX2%3D416%26cropY1%3D0%26cropY2%3D416)
 
 **Autodesk:**
-- Autodesk Maya is a 3D computer Graphic Application which is used in the development of video games, 3D applications, animated films, TV series, and any visual effects.
+- Autodesk Maya is a 3D computer Graphic Application that is used in the development of video games, 3D applications, animated films, TV series, and any visual effects.
 - The complete name is Autodesk Maya, but it is shortened to “Maya”. This software was previously created by “Alias Systems Corporation”, but Autodesk took all rights under its name. It runs on Windows, MAC OS, and Linux as well.
 
 ![foundryLogo](https://cdn.worldvectorlogo.com/logos/foundry-nuke.svg)
 
 **The Foundry's Nuke:**
-- Nuke is a node-based digital compositing and visual effects application first developed by Digital Domain, and used for television and film post-production.
+- Nuke is a node-based digital compositing and visual effects application first developed by Digital Domain and used for television and film post-production.
+- Nuke's users include Digital Domain, Walt Disney Animation Studios, Blizzard Entertainment, DreamWorks Animation, Illumination Mac Guff, Sony Pictures Imageworks, Sony Pictures Animation, Framestore, Weta Digital, Double Negative, and Industrial Light & Magic.,
+- Nuke (the name deriving from 'New compositor') was originally developed by software engineer Phil Beffrey and later Bill Spitzak for in-house use at Digital Domain beginning in 1993. In addition to standard compositing, Nuke was used to render higher-resolution versions of composites from Autodesk Flame.
+
 
 
 [Table of Contents](https://github.com/fet204/Wiki/wiki/Table-of-Contents)
