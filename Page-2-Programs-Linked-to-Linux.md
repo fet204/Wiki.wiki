@@ -5,6 +5,7 @@
 - The complete name is Autodesk Maya, but it is shortened to “Maya”. This software was previously created by “Alias Systems Corporation”, but Autodesk took all rights under its name. It runs on Windows, MAC OS, and Linux as well.
 - Autodesk gives a faster performance as it has Cached Playback, which enables a user to check the animation in Viewport. Similarly, in many areas, Maya is more responsive, which users notice and helps them to work faster.
 - Autodesk is usually used in the Film industry to create animated movies and cartoons and give special effects to any video. This software gives us a wide variety of scope to create live models that give actual live 3D effects. A candidate who learns this software can make games that are now a trend in the market of playing new games. Also, the person can play the role of the cameraman in any kind of short movie, TV serials, movies and advertisements.
+
 **Games:**
 - Games that was running on the Autodesk Maya are Dead by daylight, Call of duty black ops 3, For honor, and Watch dogs 2 
 
