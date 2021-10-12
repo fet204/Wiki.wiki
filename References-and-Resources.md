@@ -1,7 +1,7 @@
 Page 1 The Beginning of Linux
-* [[Resource 1 link]](https://www.youtube.com/watch?v=sheqhcrE1gs)
-* [[Resource 2 link]](https://www.oreilly.com/library/view/running-linux-third/156592469X/ch01s02.html)
-* [[Resource 3 link]](https://fossbytes.com/linus-torvaldss-famous-email-first-linux-announcement/)
+* [Resource 1 link](https://www.youtube.com/watch?v=sheqhcrE1gs)
+* [Resource 2 link](https://www.oreilly.com/library/view/running-linux-third/156592469X/ch01s02.html)
+* [Resource 3 link](https://fossbytes.com/linus-torvaldss-famous-email-first-linux-announcement/)
 
 ***
 Page 2 Programs linked to Linux 
