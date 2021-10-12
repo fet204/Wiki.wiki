@@ -5,8 +5,9 @@ Page 1 The Beginning of Linux
 
 ***
 Page 2 Programs linked to Linux 
-* Resource 1 link
-* Resource 2 link
+* Autodesk Maya Resource https://www.educba.com/what-is-maya/
+* Foundry's Nuke Resource https://en.wikipedia.org/wiki/Nuke_(software)
+* Foundry's Nuke Resource 2 https://www.foundry.com/products/nuke
 
 ***
 Page 3 Linux with the Cloud
