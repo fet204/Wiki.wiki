@@ -10,7 +10,7 @@
 
 **The Foundry's Nuke:**
 - Nuke is a node-based digital compositing and visual effects application first developed by Digital Domain and used for television and film post-production.
-- Nuke's users include Digital Domain, Walt Disney Animation Studios, Blizzard Entertainment, DreamWorks Animation, Illumination Mac Guff, Sony Pictures Imageworks, Sony Pictures Animation, Framestore, Weta Digital, Double Negative, and Industrial Light & Magic.,
+- Nuke's users include Digital Domain, Walt Disney Animation Studios, Blizzard Entertainment, DreamWorks Animation, Illumination Mac Guff, Sony Pictures Imageworks, Sony Pictures Animation, Framestore, Weta Digital, Double Negative, and Industrial Light & Magic.
 - Nuke (the name deriving from 'New compositor') was originally developed by software engineer Phil Beffrey and later Bill Spitzak for in-house use at Digital Domain beginning in 1993. In addition to standard compositing, Nuke was used to render higher-resolution versions of composites from Autodesk Flame.
 
 
