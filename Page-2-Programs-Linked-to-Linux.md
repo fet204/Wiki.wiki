@@ -13,6 +13,8 @@
 - Nuke is a node-based digital compositing and visual effects application first developed by Digital Domain and used for television and film post-production.
 - Nuke's users include Digital Domain, Walt Disney Animation Studios, Blizzard Entertainment, DreamWorks Animation, Illumination Mac Guff, Sony Pictures Imageworks, Sony Pictures Animation, Framestore, Weta Digital, Double Negative, and Industrial Light & Magic.
 - Nuke (the name deriving from 'New compositor') was originally developed by software engineer Phil Beffrey and later Bill Spitzak for in-house use at Digital Domain beginning in 1993. In addition to standard compositing, Nuke was used to render higher-resolution versions of composites from Autodesk Flame.
+- For over 20 years, Nuke has empowered teams to work together to get pixel-perfect results, fast—all without sacrificing creativity and quality. Whether their focus is on blockbusters, short-form or binge-worthy episodic content, Nuke’s power, flexibility and robust toolset empowers whole teams to create the best content, with the same tools used by leading studios. Watch what studios all around the world say about Nuke.
+- The Nuke family makes up a fundamental ecosystem of tools with a global, industry-wide reach and impact—powering up pipelines, talent pools, and studios large and small. Made up of Nuke, NukeX, Nuke Studio, Hiero and HieroPlayer and Nuke Indie, this family of formidable tools seamlessly tackles high-end compositing, conform, VFX editorial and review
 
 
 
