@@ -9,7 +9,7 @@ Page 2 Programs linked to Linux
 * Resource 2 link
 
 ***
-Page 3 Linux with The Cloud
+Page 3 Linux with the Cloud
 * Resource https://cloud.google.com/compute/docs/quickstart-linux
 * Resource  https://www.cloudlinux.com
 
