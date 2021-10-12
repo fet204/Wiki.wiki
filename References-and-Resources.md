@@ -1,5 +1,5 @@
 Page 1 The Beginning of Linux
-* Resource https://www.youtube.com/watch?v=sheqhcrE1gs
+* [[Resource 1 link]](https://www.youtube.com/watch?v=sheqhcrE1gs)
 * Resource https://www.oreilly.com/library/view/running-linux-third/156592469X/ch01s02.html
 * Resource https://fossbytes.com/linus-torvaldss-famous-email-first-linux-announcement/
 
