@@ -11,8 +11,8 @@ Page 2 Programs linked to Linux
 
 ***
 Page 3 Linux with the Cloud
-* Resource https://cloud.google.com/compute/docs/quickstart-linux
-* Resource  https://www.cloudlinux.com
+* [Resource 1](https://cloud.google.com/compute/docs/quickstart-linux)
+* [Resource 2 ](https://www.cloudlinux.com)
 
 ***
 Page 4 Importance of Linux
