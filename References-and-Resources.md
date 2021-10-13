@@ -11,7 +11,7 @@ Page 2 Programs linked to Linux
 
 ***
 Page 3 Linux with the Cloud
-* [Cloud Security](https://cloud.google.com/compute/docs/quickstart-linux)
+* [Cloud Security](https://www.linuxfoundation.org/webinars/cloud-native-security-exposed/)
 * [CloudOS ](https://www.cloudlinux.com)
 
 ***
