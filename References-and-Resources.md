@@ -16,9 +16,9 @@ Page 3 Linux with the Cloud
 
 ***
 Page 4 Importance of Linux
-* [Resource 1 link](https://www.linux.com/what-is-linux/ )
-* [Resource 2 link](https://opensource.com/resources/linux)
-* [Resource 3 link](https://www.linux.com/what-is-linux/ )
+* [What is linux](https://www.linux.com/what-is-linux/ )
+* [open source linux](https://opensource.com/resources/linux)
+* [linux](https://www.linux.com/what-is-linux/ )
 
 
 ***
