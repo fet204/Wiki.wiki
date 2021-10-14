@@ -1,4 +1,4 @@
-![Linux picture](https://media.geeksforgeeks.org/wp-content/uploads/s2-1.jpg)
+![Linux picture](https://www.onlogic.com/company/io-hub/wp-content/uploads/2009/01/Read-only-Linux.jpg)
 
 # **What is Linux**?
 
