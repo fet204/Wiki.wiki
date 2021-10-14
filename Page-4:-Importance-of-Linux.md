@@ -22,6 +22,10 @@ So open source. What does it mean to be open source? Open source is something th
 
 ![Linux picture](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6f8t5G8dnRZCK94cr7yanzKhlinCqBOXH4g&usqp=CAU)
 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6f8t5G8dnRZCK94cr7yanzKhlinCqBOXH4g&usqp=CAU" alt="linux" align="right" width="200">
+
+<img src="https://github.com/95evankang/Group-Project/raw/main/ISO_C%2B%2B_Logo.svg" alt="alt text" align="right" width="200">
+
 # **Why Linux is important**
 
 So what's the whole point of all these points? Well, Linux has lots to offer only if you are willing to take the chance to learn how it works. While it can be daunting for new people, it is not as bad as you think. Without Linux, there would be much less free ways people can go and teach themselves. When something is open source, people are free to go into depth with the program, explore how it works and teach it to other people who are also learning how something works. Without Linux Microsoft wouldn’t have had a baseline to be created. 
