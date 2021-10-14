@@ -7,7 +7,7 @@
 - Autodesk is usually used in the Film industry to create animated movies and cartoons and give special effects to any video. This software gives us a wide variety of scope to create live models that give actual live 3D effects. A candidate who learns this software can make games that are now a trend in the market of playing new games. Also, the person can play the role of the cameraman in any kind of short movie, TV serials, movies and advertisements.
 
 **Games**
-- Games that was running on the Autodesk Maya are Dead by daylight, Call of duty black ops 3, For honor, and Watch dogs 2 
+- Games that are running on the Maya software are Dead by daylight, Call of duty black ops 3, For honor, and Watch dogs 2 
 
 
 
