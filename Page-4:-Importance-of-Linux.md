@@ -20,7 +20,7 @@ So open source. What does it mean to be open source? Open source is something th
 
 ***
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6f8t5G8dnRZCK94cr7yanzKhlinCqBOXH4g&usqp=CAU" alt="linux" align="right" width="200">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6f8t5G8dnRZCK94cr7yanzKhlinCqBOXH4g&usqp=CAU" alt="linux" align="right" height="20px" width="200">
 
 
 # **Why Linux is important**
