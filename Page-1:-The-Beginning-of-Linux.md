@@ -1,5 +1,4 @@
-# The Beginning of Linux
-
+> # The Beginning of Linux
 ***
 
 Linux originally started out as a personal project. Created by Linus Benedict Torvalds, who was a twenty-one-year-old Finnish university student at the time. On August 25th, 1991 Linus Torvalds publicly announced that he was creating " a (free) operating system … for 386(486) AT clones." Then a few weeks later on September 17th, 1991 Linus Torvalds released the Linux kernel. By October 5th, 1991 Linus Torvalds "announced the first 'official' version of Linux, version 0.02."
