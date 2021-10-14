@@ -16,7 +16,7 @@ So Linux. The big scary thing only hard core programmers use. If you're like me,
 
 So open source. What does it mean to be open source? Open source is something that anyone can view and work on. For example when you share a google doc with your classmates and they can view and edit the page. That is the type of open source environment that Linux emulates. Anyone can view it, edit it, copy it, save a copy, and share it with other people. This could either be the base copy or the newly edited version. Coincidentally, this is also why Linux is so popular. Since multiple people can work on it at the same time, there are always cool feature that people make that help make life much easier. The ease of access comes from how it has no operation cost. So anyone from all walks of financial life can approach Linux. One added benefit is that there is a lower issue with ransomware, malware, or viruses. While there are still Linux specific exploitations, it is much less compared to Microsoft’s exploitations.
 
-Since Linux is distributed under an open source license, you also get to run any program for any purpose. One nice thing about this is that you can also view the program and how it works. This allows you to change it to suit your needs. If you don’t like how the start menu is a rectangle, you can change it to any shape you want. 
+>Since Linux is distributed under an open source license, you also get to run any program for any purpose. One nice thing about this is that you can also view the program and how it works. This allows you to change it to suit your needs. If you don’t like how the start menu is a rectangle, you can change it to any shape you want. 
 
 ***
 
